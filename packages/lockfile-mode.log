@@ -1,0 +1,15 @@
+ • Building package lockfile-mode (from github:preetpalS/emacs-lockfile-mode)...
+Updating /mnt/store/melpa/working/lockfile-mode/
+Checking out 496b6035716df0582f879f9488f296947cabead2
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/lockfile-mode/
+  to /tmp/lockfile-modeokWFC6/lockfile-mode-20170625.507
+    lockfile-mode.el -> lockfile-mode.el
+Created lockfile-mode-20170625.507.tar containing:
+  lockfile-mode-20170625.507/
+  lockfile-mode-20170625.507/lockfile-mode-pkg.el
+  lockfile-mode-20170625.507/lockfile-mode.el
+ ✓ Success:
+  2026-02-01T23:39:44+0000  lockfile-mode-20170625.507.entry
+  2026-02-01T23:39:44+0000  lockfile-mode-20170625.507.tar
+Built lockfile-mode in 3.947s, finished at 2026-02-01T23:39:46+0000

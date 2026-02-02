@@ -1,0 +1,35 @@
+ • Building package loopy (from github:okamsn/loopy)...
+Updating /mnt/store/melpa/working/loopy/
+Checking out d34569439eec8f4bd6becd4e7a46107644c1f82c
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/loopy/
+  to /tmp/loopyQt3VYb/loopy-20260125.14
+  ! lisp/loopy-commands.el -> loopy-commands.el
+  ! lisp/loopy-destructure.el -> loopy-destructure.el
+  ! lisp/loopy-instrs.el -> loopy-instrs.el
+  ! lisp/loopy-iter.el -> loopy-iter.el
+  ! lisp/loopy-misc.el -> loopy-misc.el
+  ! lisp/loopy-pcase.el -> loopy-pcase.el
+  ! lisp/loopy-seq.el -> loopy-seq.el
+  ! lisp/loopy-vars.el -> loopy-vars.el
+  ! lisp/loopy.el -> loopy.el
+  ! doc/loopy.texi -> loopy.texi
+Generating loopy.info
+Created loopy-20260125.14.tar containing:
+  loopy-20260125.14/
+  loopy-20260125.14/dir
+  loopy-20260125.14/loopy-commands.el
+  loopy-20260125.14/loopy-destructure.el
+  loopy-20260125.14/loopy-instrs.el
+  loopy-20260125.14/loopy-iter.el
+  loopy-20260125.14/loopy-misc.el
+  loopy-20260125.14/loopy-pcase.el
+  loopy-20260125.14/loopy-pkg.el
+  loopy-20260125.14/loopy-seq.el
+  loopy-20260125.14/loopy-vars.el
+  loopy-20260125.14/loopy.el
+  loopy-20260125.14/loopy.info
+ ✓ Success:
+  2026-02-01T23:40:18+0000  loopy-20260125.14.entry
+  2026-02-01T23:40:18+0000  loopy-20260125.14.tar
+Built loopy in 12.248s, finished at 2026-02-01T23:40:20+0000

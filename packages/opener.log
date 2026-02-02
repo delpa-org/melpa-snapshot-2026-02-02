@@ -1,0 +1,19 @@
+ • Building package opener (from github:0robustus1/opener.el)...
+Updating /mnt/store/melpa/working/opener/
+Checking out c384f67278046fdcd220275fdd212ab85672cbeb
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/opener/
+  to /tmp/openerQE7OWa/opener-20161207.1810
+    opener.el -> opener.el
+    opener.texi -> opener.texi
+Generating opener.info
+Created opener-20161207.1810.tar containing:
+  opener-20161207.1810/
+  opener-20161207.1810/dir
+  opener-20161207.1810/opener-pkg.el
+  opener-20161207.1810/opener.el
+  opener-20161207.1810/opener.info
+ ✓ Success:
+  2026-02-01T23:53:13+0000  opener-20161207.1810.entry
+  2026-02-01T23:53:13+0000  opener-20161207.1810.tar
+Built opener in 6.633s, finished at 2026-02-01T23:53:14+0000

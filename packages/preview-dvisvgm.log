@@ -1,0 +1,15 @@
+ • Building package preview-dvisvgm (from github:TobiasZawada/preview-dvisvgm)...
+Updating /mnt/store/melpa/working/preview-dvisvgm/
+Checking out 630e2f008c4a6c67a01824b7ad6b844977b28f87
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/preview-dvisvgm/
+  to /tmp/preview-dvisvgmuTtkWP/preview-dvisvgm-20211225.635
+    preview-dvisvgm.el -> preview-dvisvgm.el
+Created preview-dvisvgm-20211225.635.tar containing:
+  preview-dvisvgm-20211225.635/
+  preview-dvisvgm-20211225.635/preview-dvisvgm-pkg.el
+  preview-dvisvgm-20211225.635/preview-dvisvgm.el
+ ✓ Success:
+  2026-02-02T00:07:49+0000  preview-dvisvgm-20211225.635.entry
+  2026-02-02T00:07:49+0000  preview-dvisvgm-20211225.635.tar
+Built preview-dvisvgm in 4.109s, finished at 2026-02-02T00:07:50+0000

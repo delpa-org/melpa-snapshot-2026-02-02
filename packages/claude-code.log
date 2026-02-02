@@ -1,0 +1,33 @@
+ • Building package claude-code (from github:yuya373/claude-code-emacs)...
+Updating /mnt/store/melpa/working/claude-code/
+Checking out 56cccf63709b305bfd74ab72f20bd9d3b12f7d09
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/claude-code/
+  to /tmp/claude-codeFxUV0L/claude-code-20250919.1908
+    claude-code-commands.el -> claude-code-commands.el
+    claude-code-core.el -> claude-code-core.el
+    claude-code-mcp-connection.el -> claude-code-mcp-connection.el
+    claude-code-mcp-events.el -> claude-code-mcp-events.el
+    claude-code-mcp-protocol.el -> claude-code-mcp-protocol.el
+    claude-code-mcp-tools.el -> claude-code-mcp-tools.el
+    claude-code-mcp.el -> claude-code-mcp.el
+    claude-code-prompt.el -> claude-code-prompt.el
+    claude-code-ui.el -> claude-code-ui.el
+    claude-code.el -> claude-code.el
+Created claude-code-20250919.1908.tar containing:
+  claude-code-20250919.1908/
+  claude-code-20250919.1908/claude-code-commands.el
+  claude-code-20250919.1908/claude-code-core.el
+  claude-code-20250919.1908/claude-code-mcp-connection.el
+  claude-code-20250919.1908/claude-code-mcp-events.el
+  claude-code-20250919.1908/claude-code-mcp-protocol.el
+  claude-code-20250919.1908/claude-code-mcp-tools.el
+  claude-code-20250919.1908/claude-code-mcp.el
+  claude-code-20250919.1908/claude-code-pkg.el
+  claude-code-20250919.1908/claude-code-prompt.el
+  claude-code-20250919.1908/claude-code-ui.el
+  claude-code-20250919.1908/claude-code.el
+ ✓ Success:
+  2026-02-01T22:45:04+0000  claude-code-20250919.1908.entry
+  2026-02-01T22:45:03+0000  claude-code-20250919.1908.tar
+Built claude-code in 6.326s, finished at 2026-02-01T22:45:06+0000
